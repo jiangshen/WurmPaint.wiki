@@ -2,7 +2,7 @@
 2. In Android studio, clone source code from [GitHub repository](https://github.com/jiangshen/WurmPaint). 
     * you will need a GitHub account to clone this source code. 
     * within Android studio, File -> New -> Project from Version Control -> GitHub
-    * you should then see this dialog [clone dialog here]
+    * you should then see this dialog ![clone dialog](https://www.dropbox.com/s/mpz436waulqodz0/clone%20github%20project.png?dl=0)
 3. You may wish to rename folders within the cloned source code to suit your own preferences. 
     * first, make sure your project view is in Android view
     * Click on the gear wheel of this the project view tab and uncheck [whatever that thing was]
