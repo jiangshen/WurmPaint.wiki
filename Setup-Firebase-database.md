@@ -23,7 +23,7 @@ Here, you should specify a key store path, a password for your key store path, a
 11. The **add Firebase SDK** portion has already been done for you - this code is already in the WurmPaint app. Simply click through this step 
 12. For now, we'll skip the last step, `Run your app to verify installation`.
 
-## Enable authentication and analytics??
+## Enable authentication
 1. To enable email authentication on Firebase, navigate to **Authentication** and click on the **Set up sign-in method** button in your Firebase project console. Click on the **Email/Password** option and toggle the switch button to enable. 
 2. To enable Google sign-in on Firebase, click on **Google** and click enable. We've already added the SHA1 to do this, but you should also update the Project public-facing name.
 ![Enable Google Authentication](wiki/enable_googleauth.png)
